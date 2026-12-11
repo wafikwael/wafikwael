@@ -29,5 +29,5 @@ Both repos are written case studies with a synthetic dataset. The reports themse
 ## Contact
 
 - Email: wafikwaelw@gmail.com
-- LinkedIn: [linkedin.com/in/wafik-wael-wagdy](https://www.linkedin.com/in/wafik-wael-wagdy)
+- LinkedIn: [linkedin.com/in/wafik-wael](https://www.linkedin.com/in/wafik-wael)
 - Cairo, Egypt
